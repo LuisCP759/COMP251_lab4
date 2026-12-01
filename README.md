@@ -56,31 +56,127 @@ albumID,album_name,album_release_year,album_genre,album_artistID
 ## Requirements
 
 ### Deliverable 1 - Data Definition Language (12 Points)
-Review the given relational schema for tables **ARTIST** and **ALBUM**.  Convert the database schema into JSON using the data for ALBUM and ARTIST.  Consider using a syntax validator tool such as [https://jsonchecker.com/](https://jsonchecker.com/) to assist you in writing valid JSON. When documenting your code within the README.md file use the markdown syntax that allows for code to be included in your README.md file.  An example of how to implement coding markdown is listed below.  
+
+The following JSON array contains one document for each artist and embeds that artist's album or albums. This represents the one-to-many relationship between **ARTIST** and **ALBUM** by placing the related albums inside the corresponding artist document.
+
 ```json
+[
   {
-      "title": "Lab 4: From Relational Schema to Document Databases",
-      "point_value": 15
+    "artistName": "Marvin Gaye",
+    "albums": [
+      { "album_name": "What's Going On", "album_release_year": 1971, "album_genre": "soul" }
+    ]
+  },
+  {
+    "artistName": "The Beach Boys",
+    "albums": [
+      { "album_name": "Pet Sounds", "album_release_year": 1966, "album_genre": "pop" }
+    ]
+  },
+  {
+    "artistName": "Joni Mitchell",
+    "albums": [
+      { "album_name": "Blue", "album_release_year": 1971, "album_genre": "folk" }
+    ]
+  },
+  {
+    "artistName": "Stevie Wonder",
+    "albums": [
+      { "album_name": "Songs in the Key of Life", "album_release_year": 1976, "album_genre": "funk" }
+    ]
+  },
+  {
+    "artistName": "The Beatles",
+    "albums": [
+      { "album_name": "Abbey Road", "album_release_year": 1969, "album_genre": "rock" },
+      { "album_name": "Revolver", "album_release_year": 1966, "album_genre": "rock" }
+    ]
+  },
+  {
+    "artistName": "Nirvana",
+    "albums": [
+      { "album_name": "Nevermind", "album_release_year": 1991, "album_genre": "rock" }
+    ]
+  },
+  {
+    "artistName": "Fleetwood Mac",
+    "albums": [
+      { "album_name": "Rumours", "album_release_year": 1977, "album_genre": "rock" }
+    ]
+  },
+  {
+    "artistName": "Prince and the Revolution",
+    "albums": [
+      { "album_name": "Purple Rain", "album_release_year": 1984, "album_genre": "funk" }
+    ]
+  },
+  {
+    "artistName": "Bob Dylan",
+    "albums": [
+      { "album_name": "Blood on the Tracks", "album_release_year": 1975, "album_genre": "rock" },
+      { "album_name": "Highway 61 Revisited", "album_release_year": 1965, "album_genre": "rock" }
+    ]
+  },
+  {
+    "artistName": "Lauryn Hill",
+    "albums": [
+      { "album_name": "The Miseducation of Lauryn Hill", "album_release_year": 1998, "album_genre": "r&b" }
+    ]
+  },
+  {
+    "artistName": "Michael Jackson",
+    "albums": [
+      { "album_name": "Thriller", "album_release_year": 1982, "album_genre": "pop" }
+    ]
+  },
+  {
+    "artistName": "Aretha Franklin",
+    "albums": [
+      { "album_name": "I Never Loved a Man the Way I Love You", "album_release_year": 1967, "album_genre": "soul" }
+    ]
+  },
+  {
+    "artistName": "The Rolling Stones",
+    "albums": [
+      { "album_name": "Exile on Main Street", "album_release_year": 1972, "album_genre": "rock" }
+    ]
+  },
+  {
+    "artistName": "Public Enemy",
+    "albums": [
+      { "album_name": "It Takes a Nation of Millions to Hold Us Back", "album_release_year": 1988, "album_genre": "rap" }
+    ]
+  },
+  {
+    "artistName": "The Clash",
+    "albums": [
+      { "album_name": "London Calling", "album_release_year": 1979, "album_genre": "rock" }
+    ]
+  },
+  {
+    "artistName": "Kanye West",
+    "albums": [
+      { "album_name": "My Beautiful Dark Twisted Fantasy", "album_release_year": 2010, "album_genre": "rap" }
+    ]
+  },
+  {
+    "artistName": "Kendrick Lamar",
+    "albums": [
+      { "album_name": "To Pimp a Butterfly", "album_release_year": 2015, "album_genre": "rap" }
+    ]
   }
+]
 ```
-  1. Proper JSON Syntax is used to format JSON data
-  2. JSON Object is properly structured to represent a one-to-many relationship between **ARTIST** and **ALBUM**.
-  3. All 17 JSON objects are reflected in README.md file
-  4. When drafting your JSON objects, you do not need to include the artistID.
 
 ### Deliverable 2 - Reflection on relational and non-relational database schemas (3 Points)
-Reflect on the differences between relational and non-relational database schemas. Consider the advantages and disadvantages of using a document-based database like MongoDB for the given data and document your reflections within this repository README.md file. 
-  1. Reflections include 2 or more paragraphs
-  2. Thoughtful considerations given to analysis of relational and non-relational database schemas.
+
+A relational database organizes the album and artist data into separate tables with a clear schema. The `ARTIST` table stores each artist once, while the `ALBUM` table uses an artist foreign key to connect albums to their artists. This approach reduces duplicated artist names and makes updates more consistent, but it requires a join whenever an application needs an artist together with all of its albums. It is also less flexible when album documents need different optional fields because the table columns must be predefined.
+
+A document database such as MongoDB can store each artist as one JSON-style document with an embedded `albums` array. This design is a natural fit when applications usually read an artist and its albums together because the data can be retrieved from one document without a join. It is also easier to add fields or nested data over time. The disadvantage is possible data duplication and less enforcement of relationships: for example, embedding an artist name into every album would duplicate it, and embedded albums cannot be updated independently without locating the parent artist document. For this small data set, embedding is simple and readable, while a relational model may be better if albums need to be shared across multiple artists or queried and updated as separate records frequently.
 
 
 ## Submission Guidelines
 
 For this lab, you will only need to update your repository README.md file with the responses for both Deliverable 1 and 2.
 Once you have completed both deliverables above, you will need to submit the link to your repository for lab4 prior to the due date and time listed. 
-
-
-## Lab Resources
-- [Introduction to JSON Workshop slide deck](https://instructorc.github.io/site/slides/presentation/api.html)
-- [JSON Schema Examples Tutorial](https://www.mongodb.com/basics/json-schema-examples)
 
