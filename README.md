@@ -64,105 +64,200 @@ The following JSON array contains one document for each artist and embeds that a
   {
     "artistName": "Marvin Gaye",
     "albums": [
-      { "album_name": "What's Going On", "album_release_year": 1971, "album_genre": "soul" }
+      {
+        "albumID": 1,
+        "album_name": "What's Going On",
+        "album_release_year": 1971,
+        "album_genre": "soul"
+      }
     ]
   },
   {
     "artistName": "The Beach Boys",
     "albums": [
-      { "album_name": "Pet Sounds", "album_release_year": 1966, "album_genre": "pop" }
+      {
+        "albumID": 2,
+        "album_name": "Pet Sounds",
+        "album_release_year": 1966,
+        "album_genre": "pop"
+      }
     ]
   },
   {
     "artistName": "Joni Mitchell",
     "albums": [
-      { "album_name": "Blue", "album_release_year": 1971, "album_genre": "folk" }
+      {
+        "albumID": 3,
+        "album_name": "Blue",
+        "album_release_year": 1971,
+        "album_genre": "folk"
+      }
     ]
   },
   {
     "artistName": "Stevie Wonder",
     "albums": [
-      { "album_name": "Songs in the Key of Life", "album_release_year": 1976, "album_genre": "funk" }
+      {
+        "albumID": 4,
+        "album_name": "Songs in the Key of Life",
+        "album_release_year": 1976,
+        "album_genre": "funk"
+      }
     ]
   },
   {
     "artistName": "The Beatles",
     "albums": [
-      { "album_name": "Abbey Road", "album_release_year": 1969, "album_genre": "rock" },
-      { "album_name": "Revolver", "album_release_year": 1966, "album_genre": "rock" }
+      {
+        "albumID": 5,
+        "album_name": "Abbey Road",
+        "album_release_year": 1969,
+        "album_genre": "rock"
+      },
+      {
+        "albumID": 11,
+        "album_name": "Revolver",
+        "album_release_year": 1966,
+        "album_genre": "rock"
+      }
     ]
   },
   {
     "artistName": "Nirvana",
     "albums": [
-      { "album_name": "Nevermind", "album_release_year": 1991, "album_genre": "rock" }
+      {
+        "albumID": 6,
+        "album_name": "Nevermind",
+        "album_release_year": 1991,
+        "album_genre": "rock"
+      }
     ]
   },
   {
     "artistName": "Fleetwood Mac",
     "albums": [
-      { "album_name": "Rumours", "album_release_year": 1977, "album_genre": "rock" }
+      {
+        "albumID": 7,
+        "album_name": "Rumours",
+        "album_release_year": 1977,
+        "album_genre": "rock"
+      }
     ]
   },
   {
     "artistName": "Prince and the Revolution",
     "albums": [
-      { "album_name": "Purple Rain", "album_release_year": 1984, "album_genre": "funk" }
+      {
+        "albumID": 8,
+        "album_name": "Purple Rain",
+        "album_release_year": 1984,
+        "album_genre": "funk"
+      }
     ]
   },
   {
     "artistName": "Bob Dylan",
     "albums": [
-      { "album_name": "Blood on the Tracks", "album_release_year": 1975, "album_genre": "rock" },
-      { "album_name": "Highway 61 Revisited", "album_release_year": 1965, "album_genre": "rock" }
+      {
+        "albumID": 9,
+        "album_name": "Blood on the Tracks",
+        "album_release_year": 1975,
+        "album_genre": "rock"
+      },
+      {
+        "albumID": 18,
+        "album_name": "Highway 61 Revisited",
+        "album_release_year": 1965,
+        "album_genre": "rock"
+      }
     ]
   },
   {
     "artistName": "Lauryn Hill",
     "albums": [
-      { "album_name": "The Miseducation of Lauryn Hill", "album_release_year": 1998, "album_genre": "r&b" }
+      {
+        "albumID": 10,
+        "album_name": "The Miseducation of Lauryn Hill",
+        "album_release_year": 1998,
+        "album_genre": "r&b"
+      }
     ]
   },
   {
     "artistName": "Michael Jackson",
     "albums": [
-      { "album_name": "Thriller", "album_release_year": 1982, "album_genre": "pop" }
+      {
+        "albumID": 12,
+        "album_name": "Thriller",
+        "album_release_year": 1982,
+        "album_genre": "pop"
+      }
     ]
   },
   {
     "artistName": "Aretha Franklin",
     "albums": [
-      { "album_name": "I Never Loved a Man the Way I Love You", "album_release_year": 1967, "album_genre": "soul" }
+      {
+        "albumID": 13,
+        "album_name": "I Never Loved a Man the Way I Love You",
+        "album_release_year": 1967,
+        "album_genre": "soul"
+      }
     ]
   },
   {
     "artistName": "The Rolling Stones",
     "albums": [
-      { "album_name": "Exile on Main Street", "album_release_year": 1972, "album_genre": "rock" }
+      {
+        "albumID": 14,
+        "album_name": "Exile on Main Street",
+        "album_release_year": 1972,
+        "album_genre": "rock"
+      }
     ]
   },
   {
     "artistName": "Public Enemy",
     "albums": [
-      { "album_name": "It Takes a Nation of Millions to Hold Us Back", "album_release_year": 1988, "album_genre": "rap" }
+      {
+        "albumID": 15,
+        "album_name": "It Takes a Nation of Millions to Hold Us Back",
+        "album_release_year": 1988,
+        "album_genre": "rap"
+      }
     ]
   },
   {
     "artistName": "The Clash",
     "albums": [
-      { "album_name": "London Calling", "album_release_year": 1979, "album_genre": "rock" }
+      {
+        "albumID": 16,
+        "album_name": "London Calling",
+        "album_release_year": 1979,
+        "album_genre": "rock"
+      }
     ]
   },
   {
     "artistName": "Kanye West",
     "albums": [
-      { "album_name": "My Beautiful Dark Twisted Fantasy", "album_release_year": 2010, "album_genre": "rap" }
+      {
+        "albumID": 17,
+        "album_name": "My Beautiful Dark Twisted Fantasy",
+        "album_release_year": 2010,
+        "album_genre": "rap"
+      }
     ]
   },
   {
     "artistName": "Kendrick Lamar",
     "albums": [
-      { "album_name": "To Pimp a Butterfly", "album_release_year": 2015, "album_genre": "rap" }
+      {
+        "albumID": 19,
+        "album_name": "To Pimp a Butterfly",
+        "album_release_year": 2015,
+        "album_genre": "rap"
+      }
     ]
   }
 ]
